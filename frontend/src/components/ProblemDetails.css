@@ -1,0 +1,86 @@
+
+.problem-details-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+    font-family: Arial, sans-serif;
+    color: #292442;
+}
+
+.back-button {
+    padding: 10px 17px;
+    margin-bottom: 20px;
+    background: #eee7fa;
+    color: #60418f;
+    border: 1px solid #d5c8ed;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    background: #e2d6f5;
+}
+
+.problem-details-card {
+    background: white;
+    border: 1px solid #e5def5;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 3px 12px rgba(75, 55, 120, 0.06);
+}
+
+.problem-details-card h2 {
+    color: #493477;
+    font-size: 27px;
+    margin-top: 0;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.difficulty-badge.easy {
+    background: #e7f6ed;
+    color: #287447;
+}
+
+.difficulty-badge.medium {
+    background: #fff3df;
+    color: #a36513;
+}
+
+.difficulty-badge.hard {
+    background: #fde8eb;
+    color: #b33b52;
+}
+
+.problem-description {
+    margin-top: 25px;
+}
+
+.problem-description h3 {
+    color: #60418f;
+}
+
+.problem-description p {
+    color: #625b72;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.test-cases-container {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e5def5;
+}
+
+.loading-message {
+    text-align: center;
+    color: #7653ad;
+    padding: 30px;
+}

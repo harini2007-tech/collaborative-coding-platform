@@ -1,0 +1,56 @@
+
+.room-details-container {
+    width: 92%;
+    max-width: 750px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+.room-details-card {
+    background: white;
+    border: 1px solid #e5def5;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(75, 55, 120, 0.06);
+}
+
+.room-details-card h2 {
+    color: #493477;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+.room-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee8f7;
+}
+
+.room-detail-row:last-child {
+    border-bottom: none;
+}
+
+.room-detail-row span {
+    color: #756d85;
+}
+
+.room-detail-row strong {
+    color: #493477;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 500px) {
+    .room-detail-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .room-detail-row strong {
+        text-align: left;
+    }
+}

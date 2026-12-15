@@ -1,0 +1,27 @@
+
+.test-cases {
+    margin-top: 25px;
+}
+
+.test-cases h3 {
+    color: #493477;
+    margin-bottom: 18px;
+}
+
+.test-case-card {
+    background: #f7f4fc;
+    border: 1px solid #e5def5;
+    border-radius: 9px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.test-case-card p {
+    color: #625b72;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.test-case-card strong {
+    color: #493477;
+}

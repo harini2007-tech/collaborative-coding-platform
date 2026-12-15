@@ -1,0 +1,160 @@
+
+.coding-workspace {
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+    font-family: Arial, sans-serif;
+    color: #292442;
+}
+
+/* Problem details */
+.problem-section,
+.members-section,
+.code-section,
+.results-section {
+    background: #ffffff;
+    border: 1px solid #e5def5;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(75, 55, 120, 0.06);
+}
+
+.problem-section h2,
+.members-section h3,
+.code-section h3,
+.results-section h3 {
+    color: #493477;
+    margin-top: 0;
+}
+
+.problem-section p,
+.results-section p {
+    line-height: 1.7;
+    color: #625b72;
+}
+
+/* Room members */
+.members-section ul {
+    padding-left: 20px;
+}
+
+.members-section li {
+    padding: 6px 0;
+    color: #514866;
+}
+
+/* Language selector */
+.code-section label {
+    font-weight: 600;
+    color: #493477;
+}
+
+.code-section select {
+    margin-left: 10px;
+    padding: 9px 14px;
+    border: 1px solid #d5c8ed;
+    border-radius: 7px;
+    background: #f7f3ff;
+    color: #493477;
+    font-size: 14px;
+}
+
+/* Code editor */
+.code-section textarea {
+    display: block;
+    width: 100%;
+    min-height: 350px;
+    margin: 18px 0;
+    padding: 18px;
+    box-sizing: border-box;
+    background: #211d2e;
+    color: #eee9fa;
+    border: 1px solid #403653;
+    border-radius: 10px;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    resize: vertical;
+    outline: none;
+}
+
+.code-section textarea:focus {
+    border-color: #9b7bd3;
+}
+
+/* Buttons */
+.code-section button {
+    margin-right: 12px;
+    margin-top: 5px;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #7653ad;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.code-section button:hover {
+    background: #60418f;
+}
+
+/* Messages */
+.coding-workspace > p {
+    padding: 12px 16px;
+    background: #f3edff;
+    border: 1px solid #dfd0fa;
+    border-radius: 7px;
+    color: #60418f;
+}
+
+/* Output */
+.coding-workspace pre {
+    padding: 18px;
+    background: #211d2e;
+    color: #eee9fa;
+    border-radius: 9px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    line-height: 1.6;
+}
+
+/* Test results */
+.results-section h4 {
+    color: #7653ad;
+}
+
+.results-section hr {
+    border: none;
+    border-top: 1px solid #e5def5;
+    margin: 18px 0;
+}
+
+.results-section p {
+    overflow-wrap: anywhere;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .coding-workspace {
+        width: 94%;
+    }
+
+    .code-section textarea {
+        min-height: 260px;
+    }
+
+    .code-section button {
+        margin-bottom: 10px;
+    }
+
+    .problem-section,
+    .members-section,
+    .code-section,
+    .results-section {
+        padding: 16px;
+    }
+}

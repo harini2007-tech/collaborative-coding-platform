@@ -1,0 +1,24 @@
+@import "./CreateRoom.css";
+
+.room-form-card form label {
+    display: block;
+    color: #493477;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.room-form-card form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d5c8ed;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+}
+
+.room-form-card form input:focus {
+    border-color: #9272c4;
+    box-shadow: 0 0 0 3px #f0eaff;
+}

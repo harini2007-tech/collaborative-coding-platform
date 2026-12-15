@@ -1,0 +1,75 @@
+
+.room-form-container {
+    width: 92%;
+    max-width: 550px;
+    margin: 35px auto;
+    font-family: Arial, sans-serif;
+}
+
+.room-form-card {
+    background: white;
+    border: 1px solid #e5def5;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 3px 12px rgba(75, 55, 120, 0.06);
+}
+
+.room-form-card h2 {
+    color: #493477;
+    margin-top: 0;
+}
+
+.room-form-card > p {
+    color: #756d85;
+    line-height: 1.6;
+}
+
+.selected-problem {
+    background: #f3edff;
+    padding: 13px;
+    border-radius: 7px;
+    color: #60418f;
+    margin: 20px 0;
+}
+
+.room-form-card form button {
+    width: 100%;
+    padding: 12px;
+    background: #7653ad;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.room-form-card form button:hover {
+    background: #60418f;
+}
+
+.room-code-display {
+    margin-top: 22px;
+    padding: 18px;
+    background: #f3edff;
+    border: 1px dashed #b69bdc;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.room-code-display p {
+    color: #756d85;
+    margin-top: 0;
+}
+
+.room-code-display strong {
+    color: #493477;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.room-message {
+    color: #60418f;
+    text-align: center;
+    margin-top: 15px;
+}
